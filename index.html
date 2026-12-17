@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حيدر الأمين | Haider Alamen</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<style>
+/* ألوان الهوية: غيّرها هنا لتطابق اللوجو */
+:root{--p:#12314a;--s:#c08a2e;--a:#e9eff3}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:#1d2a35;background:#fff}
+.bp{background:var(--p);color:#fff}.tp{color:var(--p)}.ba{background:var(--a)}
+.btn{display:inline-block;background:var(--s);color:#141414;font-weight:800;padding:.7rem 1.6rem;border-radius:.4rem}
+.btn:hover{filter:brightness(1.1)}
+h2{font-size:1.9rem;font-weight:800;color:var(--p);margin-bottom:2rem}
+.card{border:1px solid #d8e0e6;border-radius:.6rem;padding:1.5rem;border-top:4px solid var(--s)}
+.f{padding:.4rem 1.1rem;border:2px solid var(--p);border-radius:2rem;font-weight:600}
+.f[aria-pressed=true]{background:var(--p);color:#fff}
+.in{width:100%;border:1px solid #c5d0d8;border-radius:.4rem;padding:.7rem;color:#1d2a35}
+.wrap{max-width:70rem;margin:auto;padding:4rem 1.25rem}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-20 bg-white border-b">
+  <div class="max-w-6xl mx-auto px-5 py-3 flex flex-wrap items-center justify-between gap-3">
+    <a href="#home" class="flex items-center gap-2 font-extrabold tp text-lg"><img src="logo.png" alt="" class="h-11" onerror="this.remove()">حيدر الأمين</a>
+    <button id="menu" class="md:hidden text-2xl tp" aria-label="القائمة" aria-expanded="false">☰</button>
+    <nav id="nav" class="hidden md:flex w-full md:w-auto flex-col md:flex-row gap-3 md:gap-6 md:items-center font-semibold">
+      <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#work">أعمالنا</a><a href="#reviews">آراء العملاء</a>
+      <a href="#contact" class="btn contact">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="bp">
+  <div class="wrap md:!py-28">
+    <p class="text-xl mb-3" dir="ltr" style="text-align:right">Haider Alamen</p>
+    <h1 class="text-4xl md:text-6xl font-extrabold leading-snug max-w-3xl">نحوّل فكرتك إلى حضور رقمي واضح</h1>
+    <p class="mt-5 mb-8 max-w-xl text-lg opacity-90">تصميم وتطوير وتسويق لأصحاب المشاريع الذين يريدون أن يجدهم عملاؤهم ويثقوا بهم.</p>
+    <a href="#contact" class="btn contact">تواصل معنا</a>
+    <a href="#work" class="inline-block mr-4 underline">شاهد أعمالنا</a>
+  </div>
+</section>
+
+<section class="ba">
+  <div class="max-w-6xl mx-auto px-5 py-8 text-center">
+    <h3 class="font-extrabold tp mb-4">شركاء النجاح</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-slate-600">
+      <div class="bg-white rounded p-4">شعار الشريك 1</div><div class="bg-white rounded p-4">شعار الشريك 2</div><div class="bg-white rounded p-4">شعار الشريك 3</div><div class="bg-white rounded p-4">شعار الشريك 4</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="wrap">
+  <h2>من نحن</h2>
+  <p class="max-w-3xl text-lg leading-loose">حيدر الأمين علامة تقدّم خدمات رقمية للأفراد والشركات الناشئة. نبدأ بفهم هدفك، ثم نصمم حلاً بسيطاً يخدمه، ونبقى معك بعد التسليم للدعم والتطوير.</p>
+</section>
+
+<section id="services" class="ba"><div class="wrap">
+  <h2>خدماتنا</h2>
+  <div id="sv" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</div></section>
+
+<section class="bp"><div class="wrap !py-12 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+  <!-- ضع أرقامك الحقيقية مكان 00 -->
+  <div><b class="block text-4xl">00</b>مشروع منجز</div>
+  <div><b class="block text-4xl">00</b>عميل</div>
+  <div><b class="block text-4xl">00</b>سنوات خبرة</div>
+  <div><b class="block text-4xl">00</b>خدمة مقدمة</div>
+</div></section>
+
+<section id="work" class="wrap">
+  <h2>أحدث الأعمال</h2>
+  <div class="flex flex-wrap gap-3 mb-6">
+    <button class="f" data-f="all" aria-pressed="true">الكل</button>
+    <button class="f" data-f="web" aria-pressed="false">مواقع</button>
+    <button class="f" data-f="design" aria-pressed="false">تصميم</button>
+    <button class="f" data-f="mkt" aria-pressed="false">تسويق</button>
+  </div>
+  <div id="wk" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+</section>
+
+<section id="reviews" class="ba"><div class="wrap">
+  <h2>آراء العملاء</h2>
+  <div class="grid md:grid-cols-3 gap-5">
+    <blockquote class="card bg-white">ضع هنا رأي عميلك الأول.<footer class="mt-3 font-extrabold">اسم العميل</footer></blockquote>
+    <blockquote class="card bg-white">ضع هنا رأي عميلك الثاني.<footer class="mt-3 font-extrabold">اسم العميل</footer></blockquote>
+    <blockquote class="card bg-white">ضع هنا رأي عميلك الثالث.<footer class="mt-3 font-extrabold">اسم العميل</footer></blockquote>
+  </div>
+</div></section>
+
+<section id="contact" class="wrap grid md:grid-cols-2 gap-10">
+  <div>
+    <h2>تواصل معنا</h2>
+    <p class="mb-3">الهاتف: <a href="tel:0992105833" dir="ltr" class="font-extrabold">0992105833</a></p>
+    <p class="break-all">البريد: <a href="mailto:haiderelamen65@gmail.com" class="font-extrabold">haiderelamen65@gmail.com</a></p>
+  </div>
+  <form id="form" class="space-y-3">
+    <input class="in" name="n" placeholder="الاسم" aria-label="الاسم" required>
+    <input class="in" name="c" placeholder="رقم هاتفك أو بريدك" aria-label="رقم هاتفك أو بريدك" required>
+    <textarea class="in" name="m" rows="4" placeholder="رسالتك" aria-label="رسالتك" required></textarea>
+    <button class="btn w-full">إرسال الرسالة</button>
+  </form>
+</section>
+</main>
+
+<footer class="bp text-center py-8 px-5">
+  <img src="logo.png" alt="" class="h-14 mx-auto mb-2" onerror="this.remove()">
+  <p class="font-extrabold">حيدر الأمين</p>
+  <p class="opacity-80 text-sm mt-2">© <span id="y"></span> جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+// رقم الواتساب بالصيغة الدولية بدون + أو أصفار، مثال: 9639XXXXXXXX
+const WHATSAPP = '';
+const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+
+$('#sv').innerHTML = [
+ ['تصميم المواقع','مواقع سريعة تعمل على الهاتف والكمبيوتر.'],
+ ['المتاجر الإلكترونية','متجر مرتب يسهّل على عملائك الطلب.'],
+ ['الهوية البصرية','شعار وألوان وخطوط متناسقة لعلامتك.'],
+ ['تصاميم التواصل الاجتماعي','منشورات وإعلانات بأسلوب موحد.'],
+ ['التسويق الرقمي','حملات موجهة للوصول إلى جمهورك.'],
+ ['الدعم الفني','متابعة وتحديثات بعد التسليم.']
+].map(([t,d]) => `<div class="card bg-white"><h3 class="text-xl font-extrabold tp mb-2">${t}</h3><p>${d}</p></div>`).join('');
+
+$('#wk').innerHTML = [['web','موقع شركة'],['design','هوية بصرية'],['mkt','حملة إعلانية'],['web','متجر إلكتروني'],['design','تصاميم منشورات'],['mkt','إدارة صفحات']]
+.map(([k,t],i) => `<figure data-k="${k}" class="rounded-lg overflow-hidden border"><div class="h-40 flex items-center justify-center text-white" style="background:var(${i%2?'--s':'--p'})">صورة المشروع</div><figcaption class="p-4 font-extrabold">${t} (نموذج)</figcaption></figure>`).join('');
+
+$$('.f').forEach(b => b.onclick = () => {
+  $$('.f').forEach(x => x.setAttribute('aria-pressed', x === b));
+  $$('#wk figure').forEach(c => c.hidden = b.dataset.f !== 'all' && c.dataset.k !== b.dataset.f);
+});
+
+const toggle = open => { $('#nav').classList.toggle('hidden', !open); $('#menu').setAttribute('aria-expanded', open); };
+$('#menu').onclick = () => toggle($('#nav').classList.contains('hidden'));
+$$('#nav a').forEach(a => a.addEventListener('click', () => toggle(false)));
+
+if (WHATSAPP) $$('.contact').forEach(a => { a.href = 'https://wa.me/' + WHATSAPP; a.target = '_blank'; });
+
+$('#form').onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const text = encodeURIComponent(`الاسم: ${d.get('n')}\nللتواصل: ${d.get('c')}\n${d.get('m')}`);
+  location.href = WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${text}` : `mailto:haiderelamen65@gmail.com?subject=${encodeURIComponent('رسالة من الموقع')}&body=${text}`;
+};
+$('#y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
